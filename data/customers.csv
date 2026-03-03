@@ -1,0 +1,21 @@
+customer_id,customer_name,email,city,country,age,gender,registration_date
+C001,Rahul Sharma,rahul.sharma@email.com,Mumbai,India,28,Male,2022-01-15
+C002,Priya Patel,priya.patel@email.com,Delhi,India,32,Female,2022-02-20
+C003,Amit Singh,amit.singh@email.com,Bangalore,India,25,Male,2022-03-10
+C004,Sneha Reddy,sneha.reddy@email.com,Hyderabad,India,29,Female,2022-04-05
+C005,Vikram Mehta,vikram.mehta@email.com,Chennai,India,35,Male,2022-05-12
+C006,Ananya Gupta,ananya.gupta@email.com,Pune,India,27,Female,2022-06-18
+C007,Rohit Kumar,rohit.kumar@email.com,Mumbai,India,31,Male,2022-07-22
+C008,Deepa Nair,deepa.nair@email.com,Bangalore,India,26,Female,2022-08-30
+C009,Karan Shah,karan.shah@email.com,Delhi,India,33,Male,2022-09-14
+C010,Meera Joshi,meera.joshi@email.com,Mumbai,India,30,Female,2022-10-19
+C011,Arjun Verma,arjun.verma@email.com,Chennai,India,24,Male,2022-11-25
+C012,Pooja Iyer,pooja.iyer@email.com,Hyderabad,India,28,Female,2022-12-01
+C013,Suresh Pillai,suresh.pillai@email.com,Pune,India,36,Male,2023-01-08
+C014,Divya Menon,divya.menon@email.com,Mumbai,India,29,Female,2023-02-14
+C015,Nikhil Desai,nikhil.desai@email.com,Bangalore,India,27,Male,2023-03-20
+C016,Kavya Rao,kavya.rao@email.com,Delhi,India,31,Female,2023-04-25
+C017,Sanjay Tiwari,sanjay.tiwari@email.com,Chennai,India,34,Male,2023-05-30
+C018,Ritu Agarwal,ritu.agarwal@email.com,Mumbai,India,26,Female,2023-06-15
+C019,Manish Pandey,manish.pandey@email.com,Hyderabad,India,28,Male,2023-07-20
+C020,Shruti Bose,shruti.bose@email.com,Bangalore,India,32,Female,2023-08-10

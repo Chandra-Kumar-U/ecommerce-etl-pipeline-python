@@ -1,0 +1,21 @@
+product_id,product_name,category,sub_category,brand,price,stock_quantity
+P001,iPhone 14,Electronics,Mobile Phones,Apple,79999,50
+P002,Samsung Galaxy S23,Electronics,Mobile Phones,Samsung,69999,45
+P003,Sony WH-1000XM5,Electronics,Headphones,Sony,29999,30
+P004,MacBook Air M2,Electronics,Laptops,Apple,114999,20
+P005,Dell Inspiron 15,Electronics,Laptops,Dell,55999,25
+P006,Levis 501 Jeans,Clothing,Jeans,Levis,3999,100
+P007,Nike Air Max,Clothing,Footwear,Nike,8999,80
+P008,Adidas T-Shirt,Clothing,Tops,Adidas,1999,150
+P009,Prestige Cooker,Home & Kitchen,Cookware,Prestige,2499,60
+P010,Philips Air Fryer,Home & Kitchen,Appliances,Philips,6999,40
+P011,Boat Rockerz 450,Electronics,Headphones,Boat,1499,120
+P012,HP LaserJet Printer,Electronics,Printers,HP,12999,15
+P013,Wildcraft Backpack,Bags,Backpacks,Wildcraft,2999,70
+P014,Fossil Chronograph,Accessories,Watches,Fossil,14999,25
+P015,Lakme Foundation,Beauty,Makeup,Lakme,799,200
+P016,Himalaya Face Wash,Beauty,Skincare,Himalaya,199,300
+P017,Crossword Novel,Books,Fiction,Penguin,499,150
+P018,Python Programming Book,Books,Education,OReilly,2999,80
+P019,Yoga Mat,Sports,Fitness,Decathlon,999,90
+P020,Cricket Bat,Sports,Cricket,SS,3499,40
