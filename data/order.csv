@@ -1,0 +1,31 @@
+order_id,customer_id,product_id,order_date,quantity,discount_percent,payment_method,order_status
+O001,C001,P001,2023-01-10,1,5,Credit Card,Delivered
+O002,C002,P006,2023-01-12,2,10,UPI,Delivered
+O003,C003,P011,2023-01-15,1,0,Debit Card,Delivered
+O004,C004,P015,2023-01-18,3,5,UPI,Delivered
+O005,C005,P004,2023-01-20,1,8,Credit Card,Delivered
+O006,C006,P019,2023-02-01,2,0,Cash on Delivery,Delivered
+O007,C007,P007,2023-02-05,1,10,UPI,Delivered
+O008,C008,P016,2023-02-08,4,5,Debit Card,Delivered
+O009,C009,P002,2023-02-12,1,7,Credit Card,Delivered
+O010,C010,P009,2023-02-15,1,0,UPI,Delivered
+O011,C001,P003,2023-02-18,1,5,Credit Card,Delivered
+O012,C011,P017,2023-02-20,2,0,Cash on Delivery,Delivered
+O013,C012,P010,2023-03-01,1,10,UPI,Delivered
+O014,C013,P005,2023-03-05,1,5,Credit Card,Delivered
+O015,C014,P008,2023-03-08,3,0,Debit Card,Delivered
+O016,C015,P020,2023-03-12,1,0,UPI,Delivered
+O017,C016,P014,2023-03-15,1,8,Credit Card,Delivered
+O018,C017,P012,2023-03-18,1,5,Debit Card,Delivered
+O019,C018,P018,2023-03-20,2,10,UPI,Delivered
+O020,C019,P013,2023-04-01,1,0,Cash on Delivery,Delivered
+O021,C020,P001,2023-04-05,1,5,Credit Card,Delivered
+O022,C001,P007,2023-04-08,2,10,UPI,Shipped
+O023,C003,P004,2023-04-10,1,8,Credit Card,Shipped
+O024,C005,P011,2023-04-12,1,0,Debit Card,Shipped
+O025,C007,P015,2023-04-15,3,5,UPI,Processing
+O026,C009,P006,2023-04-18,2,10,Credit Card,Processing
+O027,C011,P002,2023-04-20,1,7,UPI,Processing
+O028,C013,P019,2023-04-22,2,0,Cash on Delivery,Pending
+O029,C015,P009,2023-04-25,1,0,Debit Card,Pending
+O030,C017,P003,2023-04-28,1,5,Credit Card,Pending
